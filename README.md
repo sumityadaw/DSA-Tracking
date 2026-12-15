@@ -12,6 +12,7 @@
 | [0066-plus-one](https://github.com/sumityadaw/DSA-Tracking/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sumityadaw/DSA-Tracking/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sumityadaw/DSA-Tracking/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/sumityadaw/DSA-Tracking/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sumityadaw/DSA-Tracking/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/sumityadaw/DSA-Tracking/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sumityadaw/DSA-Tracking/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/sumityadaw/DSA-Tracking/tree/master/0283-move-zeroes) |
 ## Math
 |  |
 | ------- |
